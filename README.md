@@ -2,6 +2,8 @@
 
 Working notes from Till Night Falls, a British survival game in development by Jodie at XPLAE Games, made with Claude.
 
+I'm Jodie, and I direct Till Night Falls. My aim is not to remove humans. I want to showcase this game, and if it sells, I want to hire a small team that works alongside AI.
+
 **This repository holds written notes only.** The game's code, models, artwork and story are private and will not be published here. It is a new repository, not an established open-source project. The notes are shared because the lessons may save other people time.
 
 ## Who made them
